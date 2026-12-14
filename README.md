@@ -1,5 +1,8 @@
 # dsh-selection-annotations
 
+建议使用 ***dsh-sidenote***，包含了更强的类似功能  
+It is recommended to use ***dsh-sidenote***, which includes more robust, similar functionality
+
 [English](README.md) · [简体中文](README.zh-CN.md)
 
 > Select text anywhere in the DSH Web UI — an assistant reply, a workspace file, a message from
